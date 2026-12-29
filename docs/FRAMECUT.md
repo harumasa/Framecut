@@ -13,7 +13,7 @@ xcode-select --install
 brew install rustup cmake pkgconf ffmpeg
 ```
 
-Download the [Framecut source ZIP](https://github.com/clankclankclankclank/Framecut/archive/refs/heads/main.zip) into `~/Downloads`. Extract it and launch the editor with these commands.
+Download the [Framecut source ZIP](https://github.com/harumasa/Framecut/archive/refs/heads/main.zip) into `~/Downloads`. Extract it and launch the editor with these commands.
 
 ```sh
 cd ~/Downloads

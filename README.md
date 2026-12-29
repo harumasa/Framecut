@@ -36,7 +36,7 @@ Install [Homebrew](https://brew.sh/) and the Xcode Command Line Tools. If you ne
 brew install rustup cmake pkgconf ffmpeg
 ```
 
-**From a ZIP.** Save the [source ZIP](https://github.com/clankclankclankclank/Framecut/archive/refs/heads/main.zip) as `Framecut-main.zip` in Downloads:
+**From a ZIP.** Save the [source ZIP](https://github.com/harumasa/Framecut/archive/refs/heads/main.zip) as `Framecut-main.zip` in Downloads:
 
 ```sh
 cd ~/Downloads
@@ -48,7 +48,7 @@ cd Framecut-main
 **From Git.**
 
 ```sh
-git clone https://github.com/clankclankclankclank/Framecut.git
+git clone https://github.com/harumasa/Framecut.git
 cd Framecut
 ./build_and_run_macos.sh --workspace "$PWD"
 ```
@@ -96,7 +96,7 @@ The workspace retains the Concat crate names and document format. [Engine archit
 
 ## Contribute
 
-Try it on real footage. If a cut, effect, or export behaves unexpectedly, open a [Framecut issue](https://github.com/clankclankclankclank/Framecut/issues/new/choose) with your platform, the source format, and the shortest steps that reproduce it. Effect packages, playback regressions, and build improvements are good starting points for a patch. For setup and checks, see the [contribution guide](CONTRIBUTING.md).
+Try it on real footage. If a cut, effect, or export behaves unexpectedly, open a [Framecut issue](https://github.com/harumasa/Framecut/issues/new/choose) with your platform, the source format, and the shortest steps that reproduce it. Effect packages, playback regressions, and build improvements are good starting points for a patch. For setup and checks, see the [contribution guide](CONTRIBUTING.md).
 
 If you use Framecut, a star helps others find the project.
 

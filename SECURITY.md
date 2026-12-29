@@ -9,7 +9,7 @@ Framecut is pre-1.0. Fixes go into `main` and the next release only.
 Please do not open a public issue for a security problem.
 
 Report it privately through GitHub's advisory form:
-https://github.com/clankclankclankclank/Framecut/security/advisories/new
+https://github.com/harumasa/Framecut/security/advisories/new
 
 A vulnerability in code inherited from upstream Concat may also affect
 Concat itself: report it there as well, through

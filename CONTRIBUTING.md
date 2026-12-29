@@ -1,6 +1,6 @@
 # Contributing to Framecut
 
-The fastest way to help is to try a real edit and [report what you find](https://github.com/clankclankclankclank/Framecut/issues/new/choose). Include your OS, GPU, Framecut version or Git commit, and the type of media you used. For a large feature, open an issue with a short description of the workflow and the proposed change.
+The fastest way to help is to try a real edit and [report what you find](https://github.com/harumasa/Framecut/issues/new/choose). Include your OS, GPU, Framecut version or Git commit, and the type of media you used. For a large feature, open an issue with a short description of the workflow and the proposed change.
 
 ## Set up the workspace
 
